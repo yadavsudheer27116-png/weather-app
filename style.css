@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    
+    display: flex;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.zgQYnqw6WCtjZ5NA28B1EQHaEo?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    
+}
+.container{
+    width: 400px;
+    margin: auto;
+    text-align: center;
+    margin-top: 60px;
+    border: 2px solid rgba(0, 0, 0, 0.989);
+    background-color: white;
+    padding-bottom: 25px;
+
+}
+h2{
+    margin-bottom: 15px;
+}
+#search{
+    padding: 10px;
+}
+button{
+    padding: 10px;
+}
+
+.weather-report{
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    background:#f5f5f5;
+    max-width:300px;
+    margin:auto;
+}
+
+.weather-report img{
+    width:100px;
+    height:100px;
+}
+
+.weather-report p{
+    margin:8px 0;
+    font-size:18px;
+}
